@@ -147,3 +147,17 @@ CREATE TABLE IF NOT EXISTS audit_logs (
   "timestamp" TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
   FOREIGN KEY (user_id) REFERENCES users(user_id) ON DELETE SET NULL
 );
+
+-- Lock the tables from Supabase's public Data API (PostgREST anon/auth keys);
+-- the Express API connects as the postgres role and keeps full access.
+-- With RLS enabled and no policies, public roles are denied all access.
+ALTER TABLE users             ENABLE ROW LEVEL SECURITY;
+ALTER TABLE students          ENABLE ROW LEVEL SECURITY;
+ALTER TABLE appointments      ENABLE ROW LEVEL SECURITY;
+ALTER TABLE session_notes     ENABLE ROW LEVEL SECURITY;
+ALTER TABLE referrals         ENABLE ROW LEVEL SECURITY;
+ALTER TABLE concern_reports   ENABLE ROW LEVEL SECURITY;
+ALTER TABLE risk_rules        ENABLE ROW LEVEL SECURITY;
+ALTER TABLE risk_scores       ENABLE ROW LEVEL SECURITY;
+ALTER TABLE notifications     ENABLE ROW LEVEL SECURITY;
+ALTER TABLE audit_logs        ENABLE ROW LEVEL SECURITY;
