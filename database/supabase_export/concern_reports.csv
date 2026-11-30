@@ -1,0 +1,4 @@
+report_id,concern_type,description,subject_student_id,is_confirmed,status,date_submitted
+1,bullying,May nakakita na paulit-ulit na pakikibully kay Student 4 sa locker area.,4,true,reviewed,2025-10-05 07:30:00
+2,academic pressure,Isang study group leader na nagre-report ng sobrang stress ng member nila sa finals.,,false,new,2025-11-01 14:00:00
+3,mental health,Anonymous report about a student who often isolates themselves.,6,false,new,2025-10-28 08:15:00
