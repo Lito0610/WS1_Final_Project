@@ -1,8 +1,0 @@
-rule_id,indicator_name,points
-1,referral,5
-2,multipleReferral,15
-3,urgent,5
-4,missed,15
-5,concern,10
-6,monitoring,5
-7,serious,15

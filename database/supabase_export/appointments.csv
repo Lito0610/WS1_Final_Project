@@ -1,9 +1,0 @@
-appointment_id,student_id,counselor_id,concern_type,student_message,status,appointment_date,start_time,follow_up_date,date_requested
-1,1,1,academic,Nahirapan ako sa Calculus II at Ethicals. Pwede ba magpa-advice?,completed,2025-10-15,09:00,2025-10-22,2025-10-10 08:30:00
-2,2,1,personal,May problema ako sa pamilya ko na nakakaapekto sa studies ko.,scheduled,2025-11-05,10:30,,2025-10-28 14:10:00
-3,3,1,career,Kailangan ko ng career guidance para sa specialization ko.,requested,,,,2025-11-01 09:00:00
-4,4,1,mental health,Nakakaranas ako ng anxiety at hirap magpokus sa klase.,scheduled,2025-11-03,13:00,2025-11-10,2025-10-30 16:45:00
-5,5,1,financial,Nahihirapan akong magbayad ng tuition at aasahan ko ang scholarship application.,completed,2025-10-20,11:00,,2025-10-15 10:20:00
-6,6,1,other,Nais kong magtanong tungkol sa club activities sa campus.,cancelled,2025-11-02,08:00,,2025-10-25 11:15:00
-7,1,1,academic,Follow-up sa previous appointment tungkol sa study habits.,no-show,2025-10-29,14:00,,2025-10-24 09:40:00
-8,2,1,mental health,Need someone to talk to about stress from part-time job.,requested,,,,2025-11-02 15:05:00

@@ -1,4 +1,0 @@
-score_id,student_id,school_year,total_score,risk_level,risk_indicators,date_computed
-1,1,2025-2026,10,green,"referral(5),monitoring(5)",2025-11-15 06:00:00
-2,4,2025-2026,35,yellow,"concern(10),monitoring(5),urgent(5),missed(15)",2025-11-15 06:00:00
-3,6,2025-2026,65,red,"concern(10),urgent(5),missed(15),serious(15),multipleReferral(15)",2025-11-15 06:00:00
