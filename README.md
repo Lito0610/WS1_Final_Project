@@ -1,4 +1,4 @@
-# GCAMS — Guided Counseling Appointment Management System
+# GCAMS — Guidance Counseling Appointment Management System
 
 React (Vite) front end + Node/Express REST API + PostgreSQL on Supabase.
 Full CRUD on the `appointments` table; `students`, `users`, `session_notes`,
@@ -18,14 +18,14 @@ client/                 React + Vite SPA
 
 ## API routes (appointments)
 
-| Method | Route                  | Description                        |
-|--------|------------------------|------------------------------------|
-| GET    | /api/appointments?q=   | List + search (student, number, type, status) |
-| GET    | /api/appointments/:id  | Detail incl. session note          |
-| POST   | /api/appointments      | Create (201) / 400 validation       |
-| PUT    | /api/appointments/:id  | Update / 404 if missing             |
-| DELETE | /api/appointments/:id  | Delete / 204, 404 if missing        |
-| GET    | /api/lookups           | Dropdown data (students, counselors, enums) |
+| Method | Route                 | Description                                   |
+| ------ | --------------------- | --------------------------------------------- |
+| GET    | /api/appointments?q=  | List + search (student, number, type, status) |
+| GET    | /api/appointments/:id | Detail incl. session note                     |
+| POST   | /api/appointments     | Create (201) / 400 validation                 |
+| PUT    | /api/appointments/:id | Update / 404 if missing                       |
+| DELETE | /api/appointments/:id | Delete / 204, 404 if missing                  |
+| GET    | /api/lookups          | Dropdown data (students, counselors, enums)   |
 
 All queries use parameterized placeholders (`$1, $2, …`). Validation runs
 in the browser and again in the route handlers. The UI renders user input
@@ -43,7 +43,6 @@ as text only (React escapes it by default).
 
 ## Hosting
 
-- API: deploy `server/` to Render / Railway / Fly (Node). Set `DATABASE_URL`
+- API: deploy `server/` to Supabase Set `DATABASE_URL`
   and `PORT` env vars. Enable CORS already handled by `cors()`.
-- Client: `npm run build` in `client/`, deploy `dist/` to Vercel / Netlify /
-  Cloudflare Pages with `VITE_API_URL` pointing at the API.
+- Client: `npm run build` in `client/`, deploy `dist/` to Vercel with `VITE_API_URL` pointing at the API.
