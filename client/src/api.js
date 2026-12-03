@@ -1,8 +1,8 @@
 // Online: the Vercel API URL. Locally: falls back to your laptop's Express.
-const API = (import.meta.env.VITE_API_URL || "http://localhost:3000") + "/api";
+const API = import.meta.env.VITE_API_URL || "http://localhost:4000";
 
 async function request(path, options = {}) {
-  const res = await fetch(`${BASE}${path}`, {
+  const res = await fetch(`${API}${path}`, {
     headers: { "Content-Type": "application/json" },
     ...options,
   });
