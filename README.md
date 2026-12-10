@@ -8,10 +8,10 @@ request tracking, scheduling, session notes, referrals, and concern reports.
 
 ## Team & roles
 
-| Name                 | Role                                      |
-| -------------------- | ----------------------------------------- |
-| John Lito Cultivo    | Full-stack (React, Express API, database) |
-| _add your teammates_ | _frontend / backend / database_           |
+| Name                | Role             |
+| ------------------- | ---------------- |
+| John Lito Cultivo   | database/backend |
+| Benito P Pelaez Jr. | frontend         |
 
 ## Tech stack
 
